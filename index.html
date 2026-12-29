@@ -10,134 +10,459 @@
 <meta property="og:type" content="profile">
 <link rel="canonical" href="https://learnupmathlab-code.github.io/jungtaeyangmath/">
 <meta property="og:url" content="https://learnupmathlab-code.github.io/jungtaeyangmath/">
+<link rel="preload" href="font/gm-b.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "정태양",
-  "url": "https://learnupmathlab-code.github.io/jungtaeyangmath/",
-  "jobTitle": "고2 수학 강사",
-  "description": "시대인재에서 2017년부터 수학을 가르치는 고2 수학 강사",
-  "worksFor": {"@type": "EducationalOrganization", "name": "시대인재"},
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "고려대학교 수학교육과"},
-  "knowsAbout": ["고2 수학", "대수", "미적분Ⅰ"],
-  "sameAs": ["https://blog.naver.com/jungtaeyangmath", "https://daechitime.com/teacher/정태양"]
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"#teacher","name":"정태양","url":"https://learnupmathlab-code.github.io/jungtaeyangmath/","jobTitle":"고2 수학 강사","description":"시대인재에서 2017년부터 수학을 가르치는 고2 수학 강사","worksFor":{"@type":"EducationalOrganization","name":"시대인재"},"alumniOf":{"@type":"CollegeOrUniversity","name":"고려대학교 수학교육과"},"knowsAbout":["고2 수학","대수","미적분Ⅰ"],"sameAs":["https://blog.naver.com/jungtaeyangmath","https://daechitime.com/teacher/정태양"]},
+{"@type":"Course","name":"2027 겨울 스파르타 고2 수학","description":"대수 15회와 미적분Ⅰ 12회, 모두 27회. 월, 화, 목, 금 오전 9시부터 12시 30분까지 수업하고 오후 1시 30분부터 5시까지 클리닉을 합니다.","inLanguage":"ko","provider":{"@type":"EducationalOrganization","name":"시대인재"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Onsite","startDate":"2027-01-01","endDate":"2027-02-26","instructor":{"@id":"#teacher"}}}
+]}
 </script>
 <style>
 @font-face{font-family:"Gm";src:url(font/gm-b.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Pt";src:url(font/pt-r.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Pt";src:url(font/pt-s.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--bg:#eceef1;--paper:#fff;--ink:#1b1e23;--sub:#555b66;--blue:#465d86;--line:#c3c8d2}
+@font-face{font-family:"Mm";src:url(font/mm.woff2) format("woff2");font-style:normal;font-display:swap}
+@font-face{font-family:"Mm";src:url(font/mi.woff2) format("woff2");font-style:italic;font-display:swap}
+:root{--bg:#eceef1;--paper:#fff;--ink:#171a20;--sub:#535a66;--blue:#2c4f9e;--deep:#16254a;--sky:#a9c0f2;--line:#c6ccd6;--red:#c9402f}
 *{box-sizing:border-box;margin:0}
-html{color-scheme:light;-webkit-text-size-adjust:100%}
+html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:20px}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.8 Pt,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word}
-.w{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,.say{font-family:Gm,Pt,sans-serif;font-weight:700;letter-spacing:-.02em}
-header{overflow:hidden}
-header .w{position:relative;padding-top:40px;padding-bottom:56px}
-h1{font-size:clamp(19px,2.4vw,25px);line-height:1.45}
-.say{font-size:clamp(46px,8.6vw,100px);line-height:1.16;margin-top:44px;position:relative;z-index:1}
-.say .up{color:var(--blue);display:block;font-size:1.72em;line-height:1.02}
-.art{display:block;height:auto;width:min(58%,610px);position:absolute;right:-6px;bottom:14px}
-main{background:var(--paper)}
-section{padding:68px 0;border-top:1px solid var(--line)}
-section:first-child{border:0}
-section .w{display:grid;grid-template-columns:250px 1fr;gap:20px 40px}
-h2{font-size:25px;line-height:1.4}
-p+p{margin-top:16px}
-.body{max-width:680px}
-dl{display:grid;grid-template-columns:128px 1fr;gap:14px 20px}
-dt{color:var(--blue);font-weight:600}
-dd small{display:block;color:var(--sub);font-size:15px;line-height:1.6}
-ul{padding-left:1.15em}
-li+li{margin-top:8px}
-li::marker{color:var(--blue)}
-.books{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.books img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.wide{grid-column:1/-1}
-footer{padding:44px 0 60px;color:var(--sub);font-size:16px}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.say{font-family:Gm,Pt,sans-serif;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.2vw,46px);line-height:1.28;text-wrap:balance}
+h3{font-size:20px;line-height:1.45}
+.lead{margin-top:18px;max-width:640px;color:var(--sub)}
+section{padding:104px 0}
+.white{background:var(--paper)}
+.m{font-family:Mm,"Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+.m sup,.m sub{font-size:.7em;line-height:0}
+.fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.25}
+.fr>span{display:block;padding:0 .2em}.fr>span+span{border-top:1px solid currentColor}
+.lim{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin-right:.2em}
+.lim small{display:block;font-size:.66em}
 a{color:var(--blue);text-underline-offset:4px}
-a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-@media(max-width:760px){
-  .w{padding:0 20px}
-  header .w{padding-top:28px;padding-bottom:20px}
-  .say{margin-top:30px;font-size:14.2vw}
-  .art{position:static;width:112%;margin:-24vw -8% 0 -4%}
-  section{padding:46px 0}
-  section .w{grid-template-columns:1fr}
-  dl{grid-template-columns:1fr;gap:2px}
-  dd{margin-bottom:16px}
-  .body+h2{margin-top:26px}
-  .books{grid-template-columns:repeat(2,1fr);gap:12px}
+:focus-visible{outline:3px solid #6f93e6;outline-offset:3px}
+.btn{display:inline-block;padding:13px 24px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:17px;font-family:inherit;line-height:1.5;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* 첫 화면 */
+header{overflow:hidden}
+header .w{position:relative;min-height:min(860px,96vh);padding-top:40px;padding-bottom:40px;display:flex;flex-direction:column}
+h1{font-size:clamp(19px,2.2vw,25px);line-height:1.45}
+.say{font-size:clamp(48px,9vw,112px);line-height:1.14;margin-top:auto;position:relative;z-index:1}
+.say .up{display:block;color:var(--blue);font-size:1.85em;line-height:1}
+.go{margin-top:28px;margin-bottom:auto;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.art{position:absolute;right:-24px;bottom:20px;width:min(60%,690px);height:auto}
+
+/* 체험 */
+.try{background:var(--deep);color:#fff}
+.try .lead{color:#c5cfe6}
+.pick{display:flex;gap:26px;margin-top:40px;flex-wrap:wrap}
+.pick button{background:none;border:0;border-bottom:3px solid transparent;color:#aebbd8;font:600 17px/1.6 Pt,sans-serif;padding:6px 0;cursor:pointer}
+.pick [aria-selected=true]{color:#fff;border-color:var(--sky)}
+.sheet{background:#fff;color:var(--ink);margin-top:18px;padding:44px 48px;display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;min-height:400px;align-content:start}
+.sheet+.sheet{margin-top:28px}
+.js .sheet[hidden]{display:none}
+.js .sheet+.sheet{margin-top:18px}
+.q{font-size:20px;line-height:2.15}
+.c{font:inherit;color:inherit;padding:3px 5px;border:0;background:#e3eafa;border-bottom:3px solid var(--blue);cursor:pointer;text-align:left;line-height:1.6;transition:background .2s,color .2s}
+.c:hover{background:#cfdcf8}
+.c[aria-pressed=true]{background:var(--blue);color:#fff}
+.how{color:var(--sub);font-size:15px;margin-top:20px}
+.r{list-style:none;padding:0}
+.r li{padding:0 0 18px 20px;border-left:3px solid var(--blue)}
+.r b{display:block;color:var(--blue);font-weight:600;font-size:16px}
+.r strong{font-family:Gm,sans-serif;font-size:20px;line-height:1.5;letter-spacing:-.01em;display:block}
+.r .mix{border-color:var(--ink)}.r .mix b{color:var(--ink)}
+.r span.d{display:block;font-size:16px;line-height:1.75;color:#39404c}
+.ans{grid-column:2;display:flex;align-items:baseline;gap:14px;border-top:1.5px solid var(--ink);padding-top:14px}
+.ans b{font-family:Gm,sans-serif;font-size:44px;line-height:1.1;color:var(--blue)}
+.js .r li,.js .ans{display:none}
+.js .r li.on{display:block;animation:rise .45s cubic-bezier(.2,.9,.3,1)}
+.js .ans.on{display:flex;animation:rise .6s cubic-bezier(.2,.9,.3,1)}
+.wait{color:#8a92a0;display:none}.js .wait{display:block}.js .wait.off{display:none}
+@keyframes rise{from{transform:translateY(26px);opacity:0}}
+
+/* 정답률 */
+.chart{display:grid;grid-template-columns:repeat(15,1fr);gap:clamp(3px,.9vw,12px);align-items:end;height:360px;margin-top:52px;border-bottom:1.5px solid var(--ink);padding:0;list-style:none}
+.chart li{height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:15px;line-height:1.5;color:var(--sub)}
+.chart i{display:block;background:#b9c3d6;height:calc(var(--v)*3.1px);transform-origin:bottom}
+.chart .lo i{background:var(--blue)}.chart .lo span{color:var(--blue);font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(15,1fr);gap:clamp(3px,.9vw,12px);text-align:center;font-size:14px;color:var(--sub);padding:6px 0 0;list-style:none}
+.note{font-size:15px;line-height:1.7;color:var(--sub);margin-top:14px;max-width:760px}
+.js .chart i{transform:scaleY(0)}.js .chart.on i{transform:none;transition:transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n)*35ms)}
+.pair{margin-top:84px;display:grid;grid-template-columns:1fr 1fr;gap:20px 64px}
+.pair h3{grid-column:1/-1;font-size:clamp(23px,3vw,32px);margin-bottom:12px}
+.pair dl{border-top:1.5px solid var(--ink)}
+.pair div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pair dd{font-family:Gm,sans-serif;font-size:34px;line-height:1.1}
+.pair div+div dt{font-weight:600}.pair div+div dd{color:var(--blue);font-size:52px}
+
+/* 교재 */
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;padding:0;list-style:none}
+.books img{display:block;width:100%;height:auto;box-shadow:0 1px 0 var(--line),0 14px 30px -18px #16254a88}
+.books b{display:block;font-family:Gm,sans-serif;font-size:20px;margin-top:16px}
+.books span{color:var(--sub);font-size:16px}
+.in{margin-top:88px}
+.pages{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:26px 28px 26px max(28px,calc((100vw - 1120px)/2 + 28px));margin-top:14px}
+.pages button{flex:0 0 min(74vw,430px);scroll-snap-align:center;border:0;padding:0;background:#fff;cursor:zoom-in;box-shadow:0 14px 34px -20px #16254a99}
+.pages img{display:block;width:100%;height:auto}
+dialog{border:0;padding:0;margin:auto;width:min(96vw,860px);max-width:none;max-height:94vh;overflow:auto}
+dialog::backdrop{background:#0d1630d9}
+dialog img{display:block;width:100%;height:auto}
+dialog button{position:sticky;top:0;float:right;z-index:1}
+
+/* 관리 */
+.loop{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:52px;align-items:start;padding:0;list-style:none}
+.loop img{display:block;width:100%;height:auto;margin-top:20px;border:1px solid var(--line);border-radius:14px}
+.loop p{margin-top:8px;color:var(--sub);font-size:16px;line-height:1.7}
+
+/* 시간표 */
+.win{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px;align-items:start}
+.win dl{display:grid;grid-template-columns:84px 1fr;border-top:1.5px solid var(--ink)}
+.win dt,.win dd{padding:13px 0;border-bottom:1px solid var(--line)}
+.win dt{color:var(--blue);font-weight:600}
+.cal{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.cal table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:15px;text-align:center}
+.cal caption{font-family:Gm,sans-serif;font-size:19px;text-align:left;padding-bottom:8px}
+.cal th{font-weight:400;color:var(--sub);font-size:13px}
+.cal td{padding:0;height:36px;color:#7b8492}
+.cal td b{display:grid;place-items:center;width:30px;height:30px;margin:auto;background:var(--blue);color:#fff;font-weight:600}
+
+/* 강사, 학생, 문답 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.me{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:end}
+.me img{width:100%;height:auto;display:block}
+.me dl{display:grid;grid-template-columns:96px 1fr;gap:10px 18px;margin-top:28px}
+.me dt{color:var(--blue);font-weight:600}
+.me small{display:block;color:var(--sub);font-size:15px;line-height:1.6}
+.fit ul{padding-left:1.1em;margin-top:18px}.fit li+li{margin-top:10px}.fit li::marker{color:var(--blue)}
+.fit h2{font-size:clamp(24px,3vw,32px)}
+details{border-bottom:1px solid var(--line)}
+.qa{margin-top:36px;border-top:1.5px solid var(--ink);max-width:860px}
+summary{cursor:pointer;padding:18px 40px 18px 0;font-weight:600;font-size:18px;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:26px;width:10px;height:10px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg);top:32px}
+details p{padding:0 40px 22px 0;color:#39404c}
+
+/* 문의 */
+.ask{background:var(--deep);color:#fff}
+.ask .g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ask .lead{color:#c5cfe6}
+.tel{display:inline-block;font-family:Gm,sans-serif;font-size:clamp(32px,4.6vw,52px);line-height:1.3;color:#fff;text-decoration:none;margin-top:26px;white-space:nowrap}
+.ask form{background:#fff;color:var(--ink);padding:32px;display:grid;gap:18px}
+.ask label{font-weight:600;font-size:16px}
+.ask select,.ask textarea{display:block;width:100%;margin-top:6px;font:400 17px/1.6 Pt,sans-serif;padding:11px 12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:0}
+.ask form .btn{background:var(--blue);text-align:center}
+.ask form p{font-size:15px;line-height:1.65;color:var(--sub)}
+html:not(.js) .ask form{display:none}
+footer{padding:36px 0 110px;color:var(--sub);font-size:16px}
+.bar{display:none}
+
+@media(prefers-reduced-motion:no-preference){
+  .js .art .l{transform-box:fill-box;transform-origin:50% 100%;animation:grow .75s cubic-bezier(.2,1.15,.35,1) both;animation-delay:calc(.15s + var(--n)*.11s)}
+  .js .art .l6{animation-duration:1s}.js .art .l7{animation-duration:1s}
+  .js .art .sh{animation:fade 1.2s .4s both}
+  .js .say .up{animation:upp .8s 1s cubic-bezier(.2,1.2,.35,1) both}
 }
+@keyframes grow{from{transform:scaleY(.02);opacity:0}30%{opacity:1}}
+@keyframes fade{from{opacity:0}}
+@keyframes upp{from{transform:translateY(.35em);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .chart i{transform:none}}
+
+@media(max-width:860px){
+  .w{padding:0 20px}
+  section{padding:68px 0}
+  header .w{min-height:0;padding-top:26px;padding-bottom:0}
+  .say{margin-top:34px;font-size:14.6vw}
+  .go{margin-top:20px}
+  .art{position:static;width:116%;margin:14px -8% 0 -6%}
+  .sheet{grid-template-columns:1fr;padding:26px 20px 30px;min-height:0}
+  .q{font-size:18px}
+  .ans{grid-column:1}
+  .pick{gap:8px 20px;margin-top:28px}
+  .chart{height:250px;margin-top:36px}.chart i{height:calc(var(--v)*2.1px)}
+  .chart li{font-size:12px}.nums{font-size:12px}
+  .pair,.two,.win,.ask .g{grid-template-columns:1fr;gap:34px}
+  .pair{margin-top:56px;gap:30px}.pair h3{margin-bottom:0}
+  .books{grid-template-columns:1fr 1fr;gap:26px 14px;margin-top:30px}
+  .books span{font-size:15px;line-height:1.6;display:block}
+  .in{margin-top:60px}.pages{padding:20px}
+  .loop{grid-template-columns:1fr;gap:48px;margin-top:34px}
+  .loop img{max-width:420px}
+  .cal{gap:18px}.cal td b{width:26px;height:26px;font-size:13px}.cal td{height:32px;font-size:13px}
+  .me{grid-template-columns:1fr;gap:26px}.me img{width:190px;order:2}
+  .me dl{grid-template-columns:78px 1fr}
+  .ask form{padding:24px 20px}
+  .bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;inset:auto 0 0;z-index:5;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .bar a{padding:13px 0;text-align:center;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px}
+  .bar a:first-child{background:var(--blue);color:#fff}
+}
+
+/* 첫 화면: 새로 그린 대표 문구(두께글자.py 사) */
+header{--h:#0c0e13;--t:#fff;--u:#3f73ff}
+.big{margin:auto 0 0}.big svg{display:block;width:100%;height:auto;fill:none;stroke:var(--t);overflow:visible}.big .up{stroke:var(--u)}.big .mo{display:none}
+header{background:var(--h);color:var(--t)}header .btn{background:var(--t);color:var(--h)}header .btn.ghost{background:none;color:var(--t);box-shadow:inset 0 0 0 1.5px var(--t)}.go{margin-top:20px}h1{position:relative;z-index:2}
+@media(max-width:860px){.big{margin-top:30px}.big .pc{display:none}.big .mo{display:block}header .w{padding-bottom:40px}.go{margin-top:26px}}
+@media(prefers-reduced-motion:no-preference){.js .big svg>g{animation:hit .6s cubic-bezier(.1,1,.2,1) both}.js .big .up path{animation:shoot .55s .4s cubic-bezier(.1,1.1,.3,1) both}}
+@keyframes hit{from{translate:-60px 24px;opacity:0}}@keyframes shoot{from{translate:0 320px;opacity:0}}
+.big .dp path{stroke:var(--d)}.js .big .dp .up path,.js .big .up path{animation:none}
+/* 해설 */
+.run{display:grid;grid-template-columns:1fr minmax(0,540px);gap:40px 64px;align-items:start}
+.rt{position:sticky;top:90px}
+.run .zoom{margin-top:0;box-shadow:0 26px 60px -34px #16254aa8}
+.rk{list-style:none;padding:0;margin-top:36px}
+.rk li{padding:20px 0;border-top:1px solid var(--line);color:var(--sub);font-size:16px;line-height:1.75}
+.rk b{display:block;width:fit-content;color:var(--ink);font-weight:700;font-size:19px;margin-bottom:6px}
+.rk b>i{font-style:normal;color:#20439b}
+.rk .ask{background:#e8edf7;color:#20439b;border-radius:10px;padding:5px 14px;margin-bottom:10px}
+.solve{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;margin:84px auto 0;align-items:start;max-width:860px}
+.solve h3{grid-column:1/-1;border-top:1px solid var(--line);padding-top:28px;font-size:22px}
+.solve p{margin-top:8px;color:var(--sub);font-size:16px;line-height:1.75}
+.solve p b{font-weight:600}.solve .cb{color:#1f5fc4}.solve .ck{color:var(--ink)}.solve .cr{color:#d3242b}
+.zoom{display:block;width:100%;border:1px solid var(--line);padding:0;margin-top:20px;background:#fff;cursor:zoom-in}
+.zoom img{display:block;width:100%;height:auto}
+/* 수업 */
+.cls{background:#0c0e13;color:#fff}.cls .lead,.cls .note{color:#b9c0cd}
+.shots{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:44px}
+.shots video,.shots img{display:block;width:100%;height:100%;object-fit:cover}
+.shots .v{grid-row:1/3;position:relative}.shots .v button{position:absolute;right:12px;bottom:12px;padding:7px 14px;font:600 15px/1.5 Pt,sans-serif;border:0;background:#0c0e13cc;color:#fff;cursor:pointer}
+@media(max-width:860px){.run{grid-template-columns:1fr;gap:28px}.rt{position:static}.solve{grid-template-columns:1fr;gap:32px;margin-top:56px}.shots{grid-template-columns:1fr 1fr;margin-top:30px;gap:8px}.shots .v{grid-column:1/3;grid-row:auto}}
 </style>
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
 <header><div class="w">
   <h1>시대인재 고2 수학 정태양</h1>
-  <p class="say">조건 보면,<br>무조건. <span class="up">업.</span></p>
-  <img class="art" src="img/learnup.svg" width="640" height="572" alt="">
+  <p class="big" role="img" aria-label="조건 보면, 무조건. 업."><svg class="pc" viewBox="-20 -190 1530 610" aria-hidden="true"><g transform="skewY(-9)"><g transform="translate(194 0)"><g transform="translate(0 0)"><path d="M4 18H176" stroke-width="36"/><path d="M90 24L22 102M90 24L158 102" stroke-width="36"/><path d="M90 84V150" stroke-width="36"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(194 0)"><path d="M0 19H77V108" stroke-width="38"/><path d="M104 62H150" stroke-width="30"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><g transform="translate(428 0)"><path d="M29 0V103M151 0V103" stroke-width="38"/><path d="M29 43H151M29 90H151" stroke-width="26"/><path d="M90 100V150" stroke-width="38"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(622 0)"><path d="M16 16H82V92H16Z" stroke-width="32"/><path d="M98 32H150M98 78H150" stroke-width="24"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><path d="M840 138L822 212" stroke-width="34"/></g><g transform="translate(0 206)"><path d="M35 15H145V67H35Z" stroke-width="30"/><path d="M0 108H180" stroke-width="36"/><path d="M90 120V180" stroke-width="38"/></g><g transform="translate(194 206)"><path d="M4 18H176" stroke-width="36"/><path d="M90 24L22 102M90 24L158 102" stroke-width="36"/><path d="M90 84V150" stroke-width="36"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(388 206)"><path d="M0 19H77V108" stroke-width="38"/><path d="M104 62H150" stroke-width="30"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><path d="M602 346V386" stroke-width="40"/><g class="up" transform="translate(1062 -215) scale(1.55)"><path d="M23 40V160A42 42 0 0 0 107 160V40" stroke-width="46"/><path d="M130 142H190" stroke-width="38"/><path d="M205 -900V244" stroke-width="46"/><path d="M53 256V386M205 256V386" stroke-width="46"/><path d="M53 306H205" stroke-width="32"/><path d="M53 367H205" stroke-width="38"/><path d="M258 338V386" stroke-width="48"/></g></g></svg><svg class="mo" viewBox="-20 -165 1084 1140" aria-hidden="true"><g transform="skewY(-9)"><g transform="translate(194 0)"><g transform="translate(0 0)"><path d="M4 18H176" stroke-width="36"/><path d="M90 24L22 102M90 24L158 102" stroke-width="36"/><path d="M90 84V150" stroke-width="36"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(194 0)"><path d="M0 19H77V108" stroke-width="38"/><path d="M104 62H150" stroke-width="30"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><g transform="translate(428 0)"><path d="M29 0V103M151 0V103" stroke-width="38"/><path d="M29 43H151M29 90H151" stroke-width="26"/><path d="M90 100V150" stroke-width="38"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(622 0)"><path d="M16 16H82V92H16Z" stroke-width="32"/><path d="M98 32H150M98 78H150" stroke-width="24"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><path d="M840 138L822 212" stroke-width="34"/></g><g transform="translate(0 206)"><path d="M35 15H145V67H35Z" stroke-width="30"/><path d="M0 108H180" stroke-width="36"/><path d="M90 120V180" stroke-width="38"/></g><g transform="translate(194 206)"><path d="M4 18H176" stroke-width="36"/><path d="M90 24L22 102M90 24L158 102" stroke-width="36"/><path d="M90 84V150" stroke-width="36"/><path d="M0 161H180" stroke-width="38"/></g><g transform="translate(388 206)"><path d="M0 19H77V108" stroke-width="38"/><path d="M104 62H150" stroke-width="30"/><path d="M161 0V118" stroke-width="38"/><path d="M25 118V161H180" stroke-width="38"/></g><path d="M602 346V386" stroke-width="40"/><g class="up" transform="translate(562 362) scale(1.7)"><path d="M23 40V160A42 42 0 0 0 107 160V40" stroke-width="46"/><path d="M130 142H190" stroke-width="38"/><path d="M205 -60V244" stroke-width="46"/><path d="M53 256V386M205 256V386" stroke-width="46"/><path d="M53 306H205" stroke-width="32"/><path d="M53 367H205" stroke-width="38"/><path d="M258 338V386" stroke-width="48"/></g></g></svg></p>
+  <p class="go"><a class="btn" href="#try">조건 하나 눌러 보기</a><a class="btn ghost" href="#time">겨울 시간표</a></p>
 </div></header>
 <main>
-  <section><div class="w">
-    <h2>정태양은 어떤 강사인가요</h2>
-    <div class="body">
-      <p>정태양은 2017년부터 시대인재에서 수학을 가르쳐 왔고, 지금은 고2 수학을 맡고 있습니다. 고2 모의고사 1~3등급, 그중에서도 2등급 안팎에서 막혀 있는 학생에게 맞는 수업을 합니다.</p>
-      <dl style="margin-top:30px">
-        <dt>학력</dt><dd>고려대학교 수학교육과 졸업</dd>
-        <dt>경력</dt><dd>시대인재 수학 강사 (2017년부터 지금까지)</dd>
-        <dt>지은 책</dt><dd>「마무리 약점공략 수학 N제」(마약 N제) 공저<small>2016년 오르비 베스트셀러 1위</small></dd>
-      </dl>
+
+<section class="try" id="try"><div class="w">
+  <h2>파란 조건을 눌러 보세요</h2>
+  <p class="lead">조건마다 먼저 할 일이 정해져 있습니다. 누른 조건끼리 만나면 다음 줄이 열리고, 다 누르면 답까지 갑니다. 수업에서 훈련하는 것이 이것입니다.</p>
+  <div class="pick" role="tablist" aria-label="문항 고르기">
+    <button role="tab" id="t0" aria-controls="s0" aria-selected="true">삼각함수</button>
+    <button role="tab" id="t1" aria-controls="s1" aria-selected="false">함수의 극한</button>
+    <button role="tab" id="t2" aria-controls="s2" aria-selected="false">수열의 합</button>
+  </div>
+
+  <div class="sheet" id="s0" role="tabpanel" aria-labelledby="t0">
+    <div><p class="q"><button class="c"><span class="m">0 &lt; <i>x</i> &lt; 2<i>π</i></span></button>일 때, <i class="m">x</i>에 대한 방정식 <button class="c"><span class="m">2sin<sup>2</sup> <i>x</i> − 3cos <i>x</i> = <i>k</i></span></button>가 <button class="c">서로 다른 세 실근</button>을 갖도록 하는 상수 <i class="m">k</i>의 값을 구하시오.</p>
+    <p class="how">이 페이지를 위해 만든 문항입니다.</p></div>
+    <div><p class="wait">문제에서 파란 조건 세 곳을 눌러 보세요. 순서는 상관없습니다.</p>
+    <ol class="r">
+      <li><b>범위가 있다</b><strong>바꾼 문자의 범위부터 적는다</strong><span class="d"><span class="m">cos <i>x</i> = <i>t</i></span>로 두면 <span class="m">−1 ≤ <i>t</i> &lt; 1</span>입니다. <span class="m"><i>t</i> = −1</span>이면 <i class="m">x</i>는 한 개, 나머지 <i class="m">t</i>에서는 <i class="m">x</i>가 두 개씩 나옵니다.</span></li>
+      <li><b>사인과 코사인이 섞여 있다</b><strong>하나로 통일한다</strong><span class="d"><span class="m">sin<sup>2</sup> <i>x</i> = 1 − cos<sup>2</sup> <i>x</i></span>를 넣으면 <span class="m">2 − 2cos<sup>2</sup> <i>x</i> − 3cos <i>x</i> = <i>k</i></span>입니다.</span></li>
+      <li><b>실근이 세 개다</b><strong>셋은 홀수, 한 개짜리가 끼어 있다</strong><span class="d">코사인 값 하나에 <i class="m">x</i>는 보통 두 개씩 짝으로 나옵니다. 모두 세 개이니 <i class="m">x</i>가 한 개만 나오는 값이 반드시 있습니다.</span></li>
+      <li class="mix" data-need="0 1"><b>범위 + 식</b><strong>한 문자의 이차방정식이 된다</strong><span class="d"><span class="m">2 − 2<i>t</i><sup>2</sup> − 3<i>t</i> = <i>k</i></span> <span class="m">(−1 ≤ <i>t</i> &lt; 1)</span></span></li>
+      <li class="mix" data-need="0 2"><b>범위 + 세 개</b><strong><span class="m"><i>t</i> = −1</span>이 근이다</strong><span class="d"><i class="m">x</i>가 한 개만 나오는 것은 <span class="m"><i>t</i> = −1</span>뿐입니다.</span></li>
+      <li class="mix" data-need="0 1 2"><b>셋을 합치면</b><strong>근을 넣고, 개수를 확인한다</strong><span class="d"><span class="m"><i>t</i> = −1</span>을 넣으면 <span class="m"><i>k</i> = 3</span>입니다. 이때 다른 근은 <span class="m"><i>t</i> = −<span class="fr"><span>1</span><span>2</span></span></span>이고 여기서 <i class="m">x</i>가 두 개 나와 모두 세 개입니다.</span></li>
+    </ol></div>
+    <p class="ans">답 <b>3</b></p>
+  </div>
+
+  <div class="sheet" id="s1" role="tabpanel" aria-labelledby="t1">
+    <div><p class="q"><button class="c">최고차항의 계수가 1인 삼차함수</button> <span class="m"><i>f</i>(<i>x</i>)</span>가 <button class="c"><span class="m"><span class="lim">lim<small><i>x</i>→2</small></span><span class="fr"><span><i>f</i>(<i>x</i>)</span><span>(<i>x</i> − 2)<sup>2</sup></span></span></span></button> <button class="c"><span class="m">= 5</span></button>를 만족시킬 때, <span class="m"><i>f</i>(0)</span>의 값을 구하시오.</p>
+    <p class="how">이 페이지를 위해 만든 문항입니다.</p></div>
+    <div><p class="wait">문제에서 파란 조건 세 곳을 눌러 보세요. 순서는 상관없습니다.</p>
+    <ol class="r">
+      <li><b>최고차항의 계수와 차수를 줬다</b><strong>인수를 찾으러 간다</strong><span class="d"><span class="m"><i>x</i><sup>3</sup></span>의 계수가 1인 삼차식입니다. 인수를 알수록 모르는 것이 줄어드니, 다른 조건에서 인수부터 찾습니다.</span></li>
+      <li><b>분모가 0으로 가는데 극한값이 있다</b><strong>분자도 같은 인수를 가진다</strong><span class="d">다항함수 <span class="m"><i>f</i>(<i>x</i>)</span>는 <span class="m">(<i>x</i> − 2)<sup>2</sup></span>을 인수로 가집니다.</span></li>
+      <li><b>극한값을 줬다</b><strong>약분하고 넣는다</strong><span class="d">분모를 약분한 다음 남은 식에 2를 넣은 값이 5입니다.</span></li>
+      <li class="mix" data-need="0 1"><b>삼차함수 + 인수</b><strong>식의 뼈대가 선다</strong><span class="d">삼차식에서 <span class="m">(<i>x</i> − 2)<sup>2</sup></span>을 묶어 내면 남는 것은 일차식 하나입니다. <span class="m"><i>f</i>(<i>x</i>) = (<i>x</i> − 2)<sup>2</sup>(<i>x</i> − <i>a</i>)</span></span></li>
+      <li class="mix" data-need="0 1 2"><b>셋을 합치면</b><strong>남은 하나를 구한다</strong><span class="d">약분하고 2를 넣으면 <span class="m">2 − <i>a</i> = 5</span>, <span class="m"><i>a</i> = −3</span>입니다. <span class="m"><i>f</i>(0) = 4 × 3 = 12</span></span></li>
+    </ol></div>
+    <p class="ans">답 <b>12</b></p>
+  </div>
+
+  <div class="sheet" id="s2" role="tabpanel" aria-labelledby="t2">
+    <div><p class="q">수열 <span class="m">{<i>a</i><sub><i>n</i></sub>}</span>의 <button class="c">첫째항부터 제<i class="m">n</i>항까지의 합 <span class="m"><i>S</i><sub><i>n</i></sub></span></button>이 <span class="m"><i>S</i><sub><i>n</i></sub> = <i>n</i><sup>2</sup> + 2<i>n</i></span> <button class="c"><span class="m">+ 3</span></button>일 때, <button class="c"><span class="m"><i>a</i><sub>1</sub> + <i>a</i><sub>5</sub></span></button>의 값을 구하시오.</p>
+    <p class="how">이 페이지를 위해 만든 문항입니다.</p></div>
+    <div><p class="wait">문제에서 파란 조건 세 곳을 눌러 보세요. 순서는 상관없습니다.</p>
+    <ol class="r">
+      <li><b>합을 줬다</b><strong>이웃한 합을 뺀다</strong><span class="d"><span class="m"><i>n</i> ≥ 2</span>일 때 <span class="m"><i>a</i><sub><i>n</i></sub> = <i>S</i><sub><i>n</i></sub> − <i>S</i><sub><i>n</i>−1</sub> = 2<i>n</i> + 1</span>입니다.</span></li>
+      <li><b>상수항이 0이 아니다</b><strong>첫째항은 따로 구한다</strong><span class="d"><span class="m"><i>a</i><sub>1</sub> = <i>S</i><sub>1</sub> = 1 + 2 + 3 = 6</span>입니다.</span></li>
+      <li><b>첫째항과 다른 항을 같이 묻는다</b><strong>두 항을 나눠서 구한다</strong><span class="d">첫째항은 구하는 길이 다를 수 있으니 <span class="m"><i>a</i><sub>1</sub></span>과 <span class="m"><i>a</i><sub>5</sub></span>를 한 식에 넣지 않습니다.</span></li>
+      <li class="mix" data-need="0 1"><b>합 + 상수항</b><strong>첫째항은 이 식을 따르지 않는다</strong><span class="d"><span class="m">2<i>n</i> + 1</span>에 1을 넣으면 3이지만 <span class="m"><i>a</i><sub>1</sub></span>은 6입니다.</span></li>
+      <li class="mix" data-need="0 2"><b>합 + 묻는 항</b><strong>다섯째항은 식에 넣는다</strong><span class="d"><span class="m"><i>a</i><sub>5</sub> = 2 × 5 + 1 = 11</span></span></li>
+      <li class="mix" data-need="0 1 2"><b>셋을 합치면</b><strong>더한다</strong><span class="d"><span class="m">6 + 11 = 17</span></span></li>
+    </ol></div>
+    <p class="ans">답 <b>17</b></p>
+  </div>
+</div></section>
+
+<section class="white" id="sol"><div class="w">
+  <div class="run">
+    <div class="rt">
+      <h2>수업하듯 말로 푸는<br>런업 해설</h2>
+      <p class="lead">옆에 앉아 풀어 주는 순서와 말로 쓴 해설입니다. 위에서 눌러 본 삼각함수 문항을 런업 해설로 풀었습니다.</p>
+      <ul class="rk">
+        <li><b class="ask">쌤, 그럼 끝난 거예요?</b>학생이 막히는 자리에서 학생의 물음이 먼저 나옵니다. 답은 바로 아래에 있습니다.</li>
+        <li><b><i>→</i> <span class="m"><i>t</i> = −1</span>은 무조건 근이다</b>단계 끝마다 알아낸 것을 한 줄로 남깁니다. 화살표만 따라 읽어도 풀이가 이어집니다.</li>
+        <li><b>검은 선과 <i>파란 선</i></b>그림에서 문제가 준 것은 검정, 풀면서 직접 긋고 읽어 낸 것은 파랑입니다.</li>
+      </ul>
     </div>
-  </div></section>
-  <section><div class="w">
-    <h2>어떤 수업인가요</h2>
-    <div class="body">
-      <p>해설을 읽으면 다 이해되는데 혼자서는 손이 안 나가는 학생이 많습니다. 개념을 몰라서가 아니라, 조건을 봤을 때 무엇을 해야 하는지가 몸에 붙지 않아서입니다.</p>
-      <p>그래서 풀이를 보여 주는 데서 끝내지 않고, 이 조건을 보면 왜 이것부터 해야 하는지를 훈련합니다. 조건을 보면 무조건 손이 나가게 만드는 것, 거기서부터 올라갑니다.</p>
-    </div>
-  </div></section>
-  <section><div class="w">
-    <h2>2027 겨울 스파르타</h2>
-    <dl class="body">
-      <dt>기간</dt><dd>2027년 1월 1일 ~ 2월 26일<small>2월 1일부터 9일까지는 쉽니다.</small></dd>
+    <button class="zoom"><img src="img/sol_run.webp" width="1183" height="2838" loading="lazy" alt="런업 해설. 1단계 사인이랑 코사인이 섞여 있으면 하나로, 2단계 학생 물음 ‘쌤, k도 모르는데 세 개인 걸 어떻게 써요?’와 코사인 그래프, 3단계 t = −1을 그대로 갖다 넣어 k = 3."></button>
+  </div>
+  <div class="solve">
+    <h3>시험지에는 이런 해설도 붙습니다</h3>
+    <div><p><b>문제 위에 바로 쓴 풀이.</b> 시험장에서 손이 움직이는 차례입니다. <b class="cb">파랑</b>은 문제에서 읽은 것, <b class="cr">빨강</b>은 놓치기 쉬운 이유입니다.</p>
+      <button class="zoom"><img src="img/sol_hand.webp" width="1089" height="1117" loading="lazy" alt="문제에 밑줄을 긋고 그 아래에 풀이를 손글씨로 적은 해설. 코사인을 t로 두고, 실근이 세 개이니 t = −1이 근이라고 적은 다음 k = 3을 구한다."></button></div>
+    <div><p><b>단계로 나눈 해설.</b> 단계마다 지금 할 일을 한 문장으로 먼저 적습니다. 어느 단계에서 막혔는지 바로 찾습니다.</p>
+      <button class="zoom"><img src="img/sol_step.webp" width="1134" height="1932" loading="lazy" alt="세 단계로 나눈 해설. 1단계 코사인으로 통일하자, 2단계 t의 값 하나에 x가 몇 개 나오는지 보자, 3단계 k의 값을 구하자. 끝에 참고 상자가 있다."></button></div>
+  </div>
+  <p class="note">누르면 크게 보입니다.</p>
+</div></section>
+
+<section class="cls" id="class"><div class="w">
+  <h2>수업에서는 칠판에 직접 그립니다</h2>
+  <p class="lead">2026년 겨울 시대인재N 기숙 윈터스쿨 미적분Ⅰ 수업입니다.</p>
+  <div class="shots">
+    <div class="v"><video src="img/class.mp4" poster="img/class.webp" width="1120" height="604" muted loop playsinline preload="none" aria-label="함수의 증가와 감소를 그래프로 설명하는 수업 장면, 소리 없음"></video><button hidden>멈춤</button></div>
+    <img src="img/board1.webp" width="1280" height="640" loading="lazy" alt="두 그래프가 부드럽게 이어질 조건을 색을 나눠 정리한 판서">
+    <img src="img/board2.webp" width="1280" height="640" loading="lazy" alt="미분계수의 정의를 칠판에 쓰는 정태양 강사">
+  </div>
+  <p class="note">영상은 소리가 없습니다.</p>
+</div></section>
+
+<section class="white" id="data"><div class="w">
+  <h2>앞 문항은 대부분 맞힙니다. 갈리는 곳은 뒤쪽입니다.</h2>
+  <p class="lead">2026년 겨울 스파르타에서 본 시험 27회, 405문항의 반 전체 정답률을 문항 번호별로 모았습니다.</p>
+  <ol class="chart" aria-label="문항 번호별 평균 정답률"><li class="" style="--v:93;--n:1"><span>93</span><i></i></li><li class="" style="--v:91;--n:2"><span>91</span><i></i></li><li class="" style="--v:85;--n:3"><span>85</span><i></i></li><li class="" style="--v:88;--n:4"><span>88</span><i></i></li><li class="" style="--v:82;--n:5"><span>82</span><i></i></li><li class="" style="--v:80;--n:6"><span>80</span><i></i></li><li class="" style="--v:82;--n:7"><span>82</span><i></i></li><li class="" style="--v:67;--n:8"><span>67</span><i></i></li><li class="" style="--v:69;--n:9"><span>69</span><i></i></li><li class="lo" style="--v:60;--n:10"><span>60</span><i></i></li><li class="lo" style="--v:54;--n:11"><span>54</span><i></i></li><li class="lo" style="--v:36;--n:12"><span>36</span><i></i></li><li class="" style="--v:78;--n:13"><span>78</span><i></i></li><li class="lo" style="--v:53;--n:14"><span>53</span><i></i></li><li class="lo" style="--v:14;--n:15"><span>14</span><i></i></li></ol>
+  <ol class="nums" aria-hidden="true"><li>1번</li><li>2</li><li>3</li><li>4</li><li>5번</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10번</li><li>11</li><li>12</li><li>13</li><li>14</li><li>15번</li></ol>
+  <p class="note">한 회 15문항(객관식 12, 단답형 3), 회마다 20~28명이 응시했습니다. 세로는 정답률(%)입니다.</p>
+  <div class="pair">
+    <h3>계산은 됩니다. 조건이 붙으면 손이 멈춥니다.</h3>
+    <dl><div><dt>로그 계산</dt><dd>84%</dd></div><div><dt>로그의 값이 자연수가 될 조건</dt><dd>38%</dd></div></dl>
+    <dl><div><dt>사인법칙과 코사인법칙에 바로 넣기</dt><dd>76%</dd></div><div><dt>도형에서 쓸 각을 먼저 찾기</dt><dd>47%</dd></div></dl>
+  </div>
+  <p class="note">같은 시험에서 뽑은 유형별 정답률입니다. 문항 수는 차례로 26, 7, 7, 8문항입니다.</p>
+</div></section>
+
+<section id="book"><div class="w">
+  <h2>교재는 직접 만듭니다</h2>
+  <p class="lead">수업에서는 업 시리즈 네 권을 씁니다.</p>
+  <ul class="books">
+    <li><img src="img/set.webp" width="604" height="854" alt="셋업 대수 표지" loading="lazy"><b>셋업</b></li>
+    <li><img src="img/run.webp" width="604" height="854" alt="런업 대수 표지" loading="lazy"><b>런업</b></li>
+    <li><img src="img/tune.webp" width="604" height="854" alt="튠업 대수 표지" loading="lazy"><b>튠업</b></li>
+    <li><img src="img/pick.webp" width="604" height="854" alt="픽업 대수 표지" loading="lazy"><b>픽업</b></li>
+  </ul>
+  <div class="in"><h3>셋업 대수 3단원 「지수함수와 로그함수」 안쪽</h3></div>
+</div>
+<div class="pages" tabindex="0" aria-label="교재 안쪽 여섯 쪽">
+  <button><img src="img/page12.webp" width="1075" height="1521" loading="lazy" alt="그래프를 그리는 순서를 네 가지로 정리한 쪽. 핀점, 점근선, 정의역과 치역, 증가와 감소를 차례로 정한다."></button>
+  <button><img src="img/page2.webp" width="1075" height="1521" loading="lazy" alt="3단원 지수함수와 로그함수 첫 쪽"></button>
+  <button><img src="img/page3.webp" width="1075" height="1521" loading="lazy" alt="지수함수와 로그함수의 정의와 그래프를 설명한 쪽"></button>
+  <button><img src="img/page7.webp" width="1075" height="1521" loading="lazy" alt="밑의 범위에 따라 그래프를 비교한 쪽"></button>
+  <button><img src="img/page9.webp" width="1075" height="1521" loading="lazy" alt="평행이동과 대칭이동을 정리한 쪽"></button>
+  <button><img src="img/page23.webp" width="1075" height="1521" loading="lazy" alt="역함수 관계를 이용해 좌표를 구하는 쪽"></button>
+</div>
+<div class="w"><p class="note">누르면 크게 보입니다.</p></div>
+</section>
+
+<section class="white" id="care"><div class="w">
+  <h2>못 한 숙제는 날짜를 잡아 끝까지 봅니다</h2>
+  <p class="lead">학생은 폰에서 자기 숙제와 성적, 선생님과 한 약속을 봅니다.</p>
+  <ol class="loop">
+    <li><h3>숙제를 확인합니다</h3><p>숙제마다 해 왔는지(P)와 모자란지(F)가 남습니다.</p><img src="img/hw.webp" width="780" height="684" loading="lazy" alt="날짜별 숙제 판정 화면 예시"></li>
+    <li><h3>모자라면 약속을 잡습니다</h3><p>무엇을 언제까지 할지 정하고, 그날 다시 확인합니다.</p><img src="img/promise.webp" width="780" height="706" loading="lazy" alt="숙제 약속과 확인 결과 화면 예시"></li>
+    <li><h3>시험은 회차마다 쌓입니다</h3><p>회차를 누르면 문항별로 무엇을 틀렸는지 나옵니다.</p><img src="img/grade.webp" width="780" height="1016" loading="lazy" alt="회차별 시험 성적 화면 예시"></li>
+  </ol>
+  <p class="note">화면은 수업에서 쓰는 학생 화면이고, 안에 든 학생과 숫자는 지어낸 것입니다.</p>
+</div></section>
+
+<section id="time"><div class="w">
+  <h2>2027 겨울 스파르타</h2>
+  <div class="win">
+    <dl>
+      <dt>기간</dt><dd>2027년 1월 1일 ~ 2월 26일<br>2월 1일부터 9일까지는 쉽니다.</dd>
       <dt>수업</dt><dd>월, 화, 목, 금 오전 9시 ~ 12시 30분</dd>
       <dt>클리닉</dt><dd>수업 날 오후 1시 30분 ~ 5시</dd>
       <dt>과목</dt><dd>대수 15회와 미적분Ⅰ 12회, 모두 27회</dd>
       <dt>숙제</dt><dd>수업 한 번에 50문제 안팎 (작년 기준)</dd>
     </dl>
-  </div></section>
-  <section><div class="w">
-    <h2>어떤 학생에게 맞나요</h2>
-    <div class="body">
-      <ul>
-        <li>고2 모의고사 1~3등급이고, 특히 2등급에서 오래 멈춰 있는 학생</li>
-        <li>해설을 보면 아는데 시험장에서는 첫 줄이 안 나오는 학생</li>
-        <li>방학 동안 수학에 시간을 제대로 쓸 수 있는 학생</li>
-      </ul>
-    </div>
-    <h2>권하지 않는 학생</h2>
-    <div class="body">
-      <ul>
-        <li>다른 일정이 많아 수업마다 50문제를 할 시간이 없는 학생</li>
-        <li>공식과 풀이만 빠르게 정리해 주기를 바라는 학생</li>
-      </ul>
-    </div>
-  </div></section>
-  <section><div class="w">
-    <h2>교재는 업 시리즈</h2>
-    <p class="body">수업에서는 직접 만든 교재 셋업, 런업, 튠업, 픽업을 씁니다.</p>
-    <div class="books wide">
-      <img src="img/set.png" width="604" height="854" alt="셋업 대수 표지" loading="lazy">
-      <img src="img/run.png" width="604" height="854" alt="런업 대수 표지" loading="lazy">
-      <img src="img/tune.png" width="604" height="854" alt="튠업 대수 표지" loading="lazy">
-      <img src="img/pick.png" width="604" height="854" alt="픽업 대수 표지" loading="lazy">
-    </div>
-  </div></section>
+    <div class="cal"><table><caption>1월</caption><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr><td></td><td></td><td></td><td></td><td></td><td><b>1</b></td><td>2</td></tr><tr><td>3</td><td><b>4</b></td><td><b>5</b></td><td>6</td><td><b>7</b></td><td><b>8</b></td><td>9</td></tr><tr><td>10</td><td><b>11</b></td><td><b>12</b></td><td>13</td><td><b>14</b></td><td><b>15</b></td><td>16</td></tr><tr><td>17</td><td><b>18</b></td><td><b>19</b></td><td>20</td><td><b>21</b></td><td><b>22</b></td><td>23</td></tr><tr><td>24</td><td><b>25</b></td><td><b>26</b></td><td>27</td><td><b>28</b></td><td><b>29</b></td><td>30</td></tr><tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table><table><caption>2월</caption><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td>7</td><td>8</td><td>9</td><td>10</td><td><b>11</b></td><td><b>12</b></td><td>13</td></tr><tr><td>14</td><td><b>15</b></td><td><b>16</b></td><td>17</td><td><b>18</b></td><td><b>19</b></td><td>20</td></tr><tr><td>21</td><td><b>22</b></td><td><b>23</b></td><td>24</td><td><b>25</b></td><td><b>26</b></td><td>27</td></tr><tr><td>28</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+  </div>
+</div></section>
+
+<section class="white fit"><div class="w two">
+  <div><h2>이런 학생에게 맞습니다</h2><ul>
+    <li>고2 모의고사 1~3등급이고, 특히 2등급에서 오래 멈춰 있는 학생</li>
+    <li>해설을 보면 아는데 시험장에서는 첫 줄이 안 나오는 학생</li>
+    <li>방학 동안 수학에 시간을 제대로 쓸 수 있는 학생</li></ul></div>
+  <div><h2>이런 학생에게는 권하지 않습니다</h2><ul>
+    <li>다른 일정이 많아 수업마다 50문제를 할 시간이 없는 학생</li>
+    <li>공식과 풀이만 빠르게 정리해 주기를 바라는 학생</li></ul></div>
+</div></section>
+
+<section id="me"><div class="w me">
+  <img src="img/me.webp" width="720" height="870" loading="lazy" alt="마이크를 들고 설명하는 정태양 강사 그림">
+  <div>
+    <h2>정태양은 어떤 강사인가요</h2>
+    <p class="lead">정태양은 2017년부터 시대인재에서 수학을 가르쳐 왔고, 지금은 고2 수학을 맡고 있습니다. 해설을 읽으면 다 이해되는데 혼자서는 손이 안 나가는 학생에게, 이 조건을 보면 왜 이것부터 해야 하는지를 훈련합니다.</p>
+    <dl>
+      <dt>학력</dt><dd>고려대학교 수학교육과 졸업</dd>
+      <dt>경력</dt><dd>시대인재 수학 강사 (2017년부터 지금까지)</dd>
+      <dt>지은 책</dt><dd>「마무리 약점공략 수학 N제」(마약 N제) 공저<small>2016년 오르비 베스트셀러 1위</small></dd>
+    </dl>
+  </div>
+</div></section>
+
+<section class="white" id="qa"><div class="w">
+  <h2>자주 묻는 것</h2>
+  <div class="qa">
+    <details open><summary>겨울방학에는 선행과 복습 중 무엇이 먼저인가요</summary><p>선행이 먼저입니다. 다음 학기에 배울 내용을 미리 보는 것은 필수입니다. 이미 지나간 과목을 처음부터 다시 공부할 시간은 없으니, 선행을 하다가 막히는 곳이 나오면 그와 관련된 단원의 개념과 문제를 다시 보면서 같이 정리하세요.</p></details>
+    <details><summary>숙제는 얼마나 되나요</summary><p>작년 기준으로 수업 한 번에 50문제 안팎입니다. 적지 않습니다. 조건에 손이 나가는 것은 설명을 들어서가 아니라 직접 풀어 봐야 붙기 때문입니다.</p></details>
+    <details><summary>클리닉은 언제 하나요</summary><p>수업이 있는 월, 화, 목, 금 오후 1시 30분부터 5시까지입니다.</p></details>
+    <details><summary>몇 등급이면 들을 수 있나요</summary><p>고2 모의고사 1~3등급 학생에게 맞춘 수업입니다. 그중에서도 2등급 안팎에서 막혀 있는 학생에게 가장 맞습니다.</p></details>
+  </div>
+</div></section>
+
+<section class="ask" id="ask"><div class="w g">
+  <div>
+    <h2>궁금한 것은 바로 물어보세요</h2>
+    <a class="tel" href="tel:01083167469">010-8316-7469</a>
+    <p class="lead">수업 내용과 학생에게 맞는지를 묻는 번호입니다. 수강 등록은 시대인재로 해 주세요.</p>
+  </div>
+  <form>
+    <label>학년<select name="g"><option>예비 고2 (지금 고1)</option><option>예비 고3 (지금 고2)</option><option>그 밖</option></select></label>
+    <label>최근 모의고사 수학 등급<select name="l"><option>1등급</option><option selected>2등급</option><option>3등급</option><option>4등급 아래</option><option>모름</option></select></label>
+    <label>궁금한 것<textarea name="t" rows="3" placeholder="예: 대수를 한 번 봤는데 따라갈 수 있을까요"></textarea></label>
+    <a class="btn" id="sms" href="sms:01083167469">문자로 보내기</a>
+    <p>누르면 폰의 문자 창에 내용이 적힌 채로 열립니다. 이 페이지에는 아무것도 저장되지 않습니다.</p>
+  </form>
+</div></section>
 </main>
-<footer><div class="w">
-  <p>수강 문의는 시대인재로 해 주세요. 공부법 글은 <a href="https://blog.naver.com/jungtaeyangmath">정태양 네이버 블로그</a>에 올립니다.</p>
-</div></footer>
+<footer><div class="w"><p>공부법 글은 <a href="https://blog.naver.com/jungtaeyangmath">정태양 네이버 블로그</a>에 올립니다.</p></div></footer>
+<nav class="bar" aria-label="바로 가기"><a href="tel:01083167469">전화</a><a href="#ask">문자</a><a href="#time">시간표</a></nav>
+<dialog aria-label="교재 크게 보기"><button class="btn">닫기</button><img alt=""></dialog>
+<script>
+(()=>{
+const $=(s,e=document)=>[...e.querySelectorAll(s)],tabs=$('.pick button'),sh=$('.sheet');
+const show=i=>{tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i==j);t.tabIndex=i==j?0:-1});sh.forEach((s,j)=>s.hidden=i!=j)};
+tabs.forEach((t,i)=>{t.onclick=()=>show(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:2}[e.key];if(d){const n=(i+d)%3;show(n);tabs[n].focus()}}});show(0);
+sh.forEach(s=>{const c=$('.c',s),r=$('.r li:not(.mix)',s),mx=$('.r .mix',s),a=s.querySelector('.ans'),w=s.querySelector('.wait');
+ s.querySelector('.r').setAttribute('aria-live','polite');
+ c.forEach((b,i)=>{b.setAttribute('aria-pressed','false');b.onclick=()=>{b.setAttribute('aria-pressed','true');w.classList.add('off');r[i].classList.add('on');
+  mx.forEach(l=>{if(l.dataset.need.split(' ').every(j=>c[j].getAttribute('aria-pressed')=='true'))l.classList.add('on')});
+  if(c.every(x=>x.getAttribute('aria-pressed')=='true'))a.classList.add('on')}})});
+const ch=document.querySelector('.chart');
+if('IntersectionObserver'in window)new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ch.classList.add('on');o.disconnect()}},{threshold:.25}).observe(ch);else ch.classList.add('on');
+const d=document.querySelector('dialog'),di=d.querySelector('img');
+$('.pages button,.zoom').forEach(b=>b.onclick=()=>{const m=b.querySelector('img');di.src=m.src;di.alt=m.alt;d.showModal();d.scrollTop=0});
+d.onclick=e=>{if(e.target!=di)d.close()};
+const v=document.querySelector('video'),vb=v.nextElementSibling;let stop=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lab=()=>vb.textContent=v.paused?'재생':'멈춤';vb.hidden=false;lab();v.onplay=v.onpause=lab;
+vb.onclick=()=>{stop=!v.paused;v.paused?v.play():v.pause()};
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{e[0].isIntersecting&&!stop?v.play().catch(()=>{}):v.pause()},{threshold:.3}).observe(v);
+const f=document.querySelector('form'),sms=document.getElementById('sms');
+const up=()=>{sms.href='sms:01083167469?&body='+encodeURIComponent('[수업 문의]\n학년: '+f.g.value+'\n최근 등급: '+f.l.value+'\n'+f.t.value)};
+f.oninput=up;f.onsubmit=e=>e.preventDefault();up();
+})();
+</script>
 </body>
 </html>
